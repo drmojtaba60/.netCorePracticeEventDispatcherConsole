@@ -1,0 +1,134 @@
+# .NET Core
+## Ignore Visual Studio temporary files, build results, and other common artifacts
+bin/
+obj/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.csproj.user
+
+# Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+x64/
+x86/
+[Aa]rm/
+[Aa]rm64/
+[Bb]in/
+[Oo]bj/
+*.exe
+*.pdb
+*.dll
+*.app
+*.msi
+*.msix
+*.nupkg
+*.snupkg
+
+# User-specific files
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Visual Studio Code
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# Visual Studio
+*.vs/
+*.pidb
+*.svclog
+*.scc
+
+# NuGet Packages
+*.nupkg
+packages/
+*.nuget.props
+*.nuget.targets
+
+# Rider
+.idea/
+*.sln.iml
+
+# Azure
+*.azurePipelines/
+*.azure-pipelines.yml
+
+# Test results
+[Tt]est[Rr]esult*/
+[Cc]overage*/
+*.trx
+*.xml
+*.coverage
+*.coveragexml
+
+# Dependency directories
+node_modules/
+bower_components/
+
+# Environment files
+.env
+.env.*
+!.env.example
+!.env.local.example
+
+# Logs
+*.log
+logs/
+*.log.*
+
+# Runtime data
+*.pid
+*.seed
+*.pid.lock
+
+# Local history for Visual Studio
+.localhistory/
+
+# Backup files
+*.bak
+*.swp
+*.swo
+*~
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ASP.NET Core
+wwwroot/lib/
+wwwroot/bundles/
+wwwroot/dist/
+
+# Database files
+*.mdf
+*.ldf
+*.sdf
+
+# Miscellaneous
+*.cache
+*.ilk
+*.meta
+*.tss
+*.pidb
+*.dbmdl
+*.dbproj.schemaview
+*.publishsettings
+*.Publish.xml
+*.pubxml
+*.pubxml.user
+*.suo
+*.suo
+*.cache
+*.lock.json

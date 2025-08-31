@@ -1,0 +1,35 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{54768BFA-E12A-46C2-BBAC-50901B6087BF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Shaghi.EventDispatcher", "src\EventDispatcher\Shaghi.EventDispatcher\Shaghi.EventDispatcher.csproj", "{F82937D9-6DF4-4ECC-9425-743705B1EA68}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Shahgi.UserNotifService", "Shahgi.UserNotifService\Shahgi.UserNotifService.csproj", "{D3E052DA-8112-4006-AABB-C05D7AB53077}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ConsoleRegDispatcher", "ConsoleRegDispatcher\ConsoleRegDispatcher.csproj", "{4160CB31-59FD-478D-B3FD-87D93EA7B958}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{F82937D9-6DF4-4ECC-9425-743705B1EA68} = {54768BFA-E12A-46C2-BBAC-50901B6087BF}
+		{D3E052DA-8112-4006-AABB-C05D7AB53077} = {54768BFA-E12A-46C2-BBAC-50901B6087BF}
+		{4160CB31-59FD-478D-B3FD-87D93EA7B958} = {54768BFA-E12A-46C2-BBAC-50901B6087BF}
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F82937D9-6DF4-4ECC-9425-743705B1EA68}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F82937D9-6DF4-4ECC-9425-743705B1EA68}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F82937D9-6DF4-4ECC-9425-743705B1EA68}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F82937D9-6DF4-4ECC-9425-743705B1EA68}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D3E052DA-8112-4006-AABB-C05D7AB53077}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D3E052DA-8112-4006-AABB-C05D7AB53077}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D3E052DA-8112-4006-AABB-C05D7AB53077}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D3E052DA-8112-4006-AABB-C05D7AB53077}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4160CB31-59FD-478D-B3FD-87D93EA7B958}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4160CB31-59FD-478D-B3FD-87D93EA7B958}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4160CB31-59FD-478D-B3FD-87D93EA7B958}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4160CB31-59FD-478D-B3FD-87D93EA7B958}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
